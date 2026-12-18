@@ -1,0 +1,226 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&display=swap");
+
+:root {
+  /* Primary */
+  --Purple-50: hsl(260, 100%, 95%);
+  --Purple-300: hsl(264, 82%, 80%);
+  --Purple-500: hsl(263, 55%, 52%);
+
+  /* Neutral */
+  --White: hsl(0, 0%, 100%);
+  --Grey-100: hsl(214, 17%, 92%);
+  --Grey-200: hsl(0, 0%, 81%);
+  --Grey-400: hsl(224, 10%, 45%);
+  --Grey-500: hsl(217, 19%, 35%);
+  --Dark-Blue: hsl(219, 29%, 14%);
+  --Black: hsl(0, 0%, 7%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Barlow Semi Condensed", sans-serif;
+}
+
+body {
+  background-color: var(--Grey-100);
+}
+
+#container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#comments {
+  width: 65%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  padding: 30px;
+}
+
+#daniel-comment {
+  grid-column: span 2;
+  background-color: var(--Purple-500);
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  background-image: url(./images/bg-pattern-quotation.svg);
+  background-repeat: no-repeat;
+  background-position-x: 80%;
+  background-position-y: 0.2rem;
+}
+
+#daniel-comment .names {
+  color: var(--Purple-50);
+}
+
+#daniel-comment .profiles img {
+  border: 2px solid var(--Purple-300);
+}
+
+#daniel-comment .verified-grad {
+  color: var(--Purple-50);
+}
+
+#jonathan-comment {
+  grid-column: span 1;
+  background-color: var(--Grey-500);
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+#jonathan-comment .verified-grad {
+  color: var(--Grey-200);
+}
+
+#kira-comment {
+  grid-column: span 1;
+  grid-row: span 2;
+  background-color: var(--White);
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+#kira-comment .names {
+  color: var(--Grey-500);
+}
+
+#kira-comment .verified-grad {
+  color: var(--Grey-400);
+}
+
+#kira-comment .titles {
+  color: var(--Grey-500);
+}
+
+#kira-comment .captions {
+  color: var(--Grey-500);
+}
+
+#jeanette-comment {
+  grid-column: span 1;
+  background-color: var(--White);
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+#jeanette-comment .names {
+  color: var(--Grey-500);
+}
+
+#jeanette-comment .verified-grad {
+  color: var(--Grey-400);
+}
+
+#jeanette-comment .titles {
+  color: var(--Grey-500);
+}
+
+#jeanette-comment .captions {
+  color: var(--Grey-500);
+}
+
+#patrick-comment {
+  grid-column: span 2;
+  background-color: var(--Dark-Blue);
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+#patrick-comment .profiles img {
+  border: 2px solid var(--Purple-500);
+}
+
+#patrick-comment .verified-grad {
+  color: var(--Grey-200);
+}
+
+.profiles {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+}
+
+.profiles img {
+  border-radius: 50%;
+  width: 33px;
+  height: 33px;
+}
+
+.names {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--White);
+}
+
+.verified-grad {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.titles {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--White);
+  margin-bottom: 1.5rem;
+}
+
+.captions {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--Grey-200);
+}
+
+@media (max-width: 768px) {
+    #comments {
+        grid-template-columns: 1fr;
+    }
+
+    #daniel-comment {
+        grid-column: span 1;
+        grid-row: span 1;
+        order: 1;
+        background-image: unset;
+    }
+
+    #jonathan-comment {
+        grid-column: span 1;
+        grid-row: span 1;
+        order: 2;
+    }
+
+    #jeanette-comment {
+        grid-column: span 1;
+        grid-row: span 1;
+        order: 3;
+    }
+
+    #patrick-comment {
+        grid-column: span 1;
+        grid-row: span 1;
+        order: 4;
+    }
+
+    #kira-comment {
+        grid-column: span 1;
+        grid-row: span 1;
+        order: 5;
+    }
+}
